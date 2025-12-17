@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/rueda/Downloads/EAC6/portcanto/portcanto_esquelet/mlruns/1/models/m-5bd7ebcbba0c4cae91fb847dbfeea5a3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.7.0
+model_id: m-5bd7ebcbba0c4cae91fb847dbfeea5a3
+model_size_bytes: 1593
+model_uuid: m-5bd7ebcbba0c4cae91fb847dbfeea5a3
+prompts: null
+run_id: 2ac46cfea86b44af965e834a4dfa5437
+utc_time_created: '2025-12-17 16:45:47.779405'
